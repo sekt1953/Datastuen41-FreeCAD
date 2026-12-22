@@ -107,3 +107,36 @@ På USB-C stikket sidder de store monteringsben til metalkappen (Shield).
 5. ESP32-C6-WROOM-1U
 
 Skal vi tage et kig på strapping-pins (IO8, IO9, IO15) og EN-kredsløbet næste gang, så du er sikker på, at din koordinator altid booter stabilt efter strømsvigt og nemt kan flashes?
+
+* Parts
+  * 2479774-1
+    * Mouser No: 571-2479774-1
+    * Description: USB Connectors USB-C Charge Only Receptacle,6 Pin, Top Mount, 1u GF
+    * Datasheet: [2479774-1 Datasheet (PDF)](https://www.mouser.dk/datasheet/3/80/46/ENG_DS_dnd_fly_usb_type_c_charge_only_en_0324_2404.pdf)
+  * TLV77533PDRVR
+    * Mouser No: 595-TLV77533PDRVR
+    * Description: LDO Voltage Regulators 500mA, small-size, high-PSRR low-dropout (LDO) regulator with enable
+    * Datasheet: [TLV77533PDRVR Datasheet](https://www.ti.com/lit/gpn/tlv775)
+    * Package/Case:	WSON-6
+  * USBLC6-2SC6
+    * Mouser No: 511-USBLC6-2SC6
+    * Description: ESD Protection Diodes / TVS Diodes ESD Protection Low Cap
+    * Datasheet: [USBLC6-2SC6 Datasheet (PDF)](Datasheet:
+ USBLC6-2SC6 Datasheet (PDF))
+  * 576-0805L050WR
+    * Mouser No: 576-0805L050
+    * Description: Resettable Fuses - PPTC 0.50A 6V 0805
+    * Datasheet: [0805L050WR Datasheet](https://www.littelfuse.com/assetdocs/resettable-ptcs-0805l-datasheet?assetguid=3B1FA5DC-24AA-4363-B543-EDB057C2FFFA)
+  * 821-SMF5.0A
+    * Mouser No: 821-SMF5.0ARQG
+    * Description: ESD Protection Diodes / TVS Diodes 200W, 6.7V, 5%, Unidirectional, TVS
+    * Datasheet: [SMF5.0A Datasheet](https://www.taiwansemi.com/assets/datasheet/pdf.php?pn=SMF5.0A)
+    * Package/Case:	SOD-123-2
+  * ESP32-C6-WROOM-1U-N8
+    * Mouser No: 356-ESP32C6WROOM1UN8
+    * Description: Multiprotocol Modules 8 MB (Quad SPI), 32-bit RISC-V Embedded Module
+    * Datasheet: [ESP32-C6-WROOM-1U-N8 Datasheet (PDF)](https://www.mouser.com/catalog/specsheets/Espressif%20Systems_7-11-2023_esp32-c6-wroom-1_wroom-1u_datasheet_en.pdf?_gl=1*pqsrj9*_gcl_aw*R0NMLjE3OTc4NjAwOTMuQ2p3S0NBaUF1YVBaQmhCWEVpd0FZTnV2dW9USjY2RFlrQ2NPV2xNSWVyZkhCRlY5dVVYWTZSNDJEWVlva0RMUHRMYUY3dHVNbXc5SGVob0NLZ2NRQXZEX0J3RQ..*_gcl_au*NjE0ODEyMDI2LjE3OTUyODI0NzguMTY4OTA5MTg0OC4xNzk3OTU0ODkzLjE3OTc5NTU1MTU.*_ga*MjEwMTgzNzIzNC4xNzQ0NDQ0MzU5*_ga_15W4STQT4T*czE3OTc5NTQ1ODQkbzgyJGcxJHQxNzk3OTU1Njk4JGo1NyRsMCRoMA..)
+  * GSNANOT000103
+    * Mouser No: 611-GSNANOT000103
+    * Description: Tactile Switches NANOT 240 AS
+    * Datasheet: [GSNANOT000103 Datasheet](https://www.littelfuse.com/assetdocs/littelfuse-c-k-tactile-nanot-series-datasheet?assetguid=8c2a677c-4c5f-4782-9cd8-53ea1bba085b)
